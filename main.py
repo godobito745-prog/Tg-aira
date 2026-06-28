@@ -9,7 +9,7 @@ from telegram.ext import (
 from openai import OpenAI
 
 BOT_TOKEN = os.getenv("8910887212:AAHHr0WvneTrdFTbMzf8D_Dkykls-x7Jnok")
-OPENAI_API_KEY = os.getenv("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")
+OPENAI_API_KEY = os.getenv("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")
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 
